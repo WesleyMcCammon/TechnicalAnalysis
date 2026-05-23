@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TechnicalAnalysis/TechnicalAnalysis.csproj" Id="33b0330a-1ab5-4946-9bcb-2f7c2ba0d463" />
+  <Project Path="TechnicalAnalysisTest/TechnicalAnalysisTest.csproj" Id="03dcbf32-9d6f-4d34-8d72-94e1d6a859a3" />
+</Solution>
